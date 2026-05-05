@@ -93,7 +93,11 @@ export const SpotTrends = () => {
 
         {/* Right Image */}
         <div className="flex justify-center lg:justify-end">
-          <img
+          <motion.img
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.4 }}
+            viewport={{ once: true }}
             src={Holoa}
             alt="Data insights visual"
             className="w-full max-w-lg h-auto md:h-[700px] object-cover rounded-4xl"

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { LINKS } from "../constants";
+import { LINKS } from "../Constants";
 import MobileMenu from "../assets/mobile-menu.svg";
 import CloseIcon from "../assets/close.svg";
 

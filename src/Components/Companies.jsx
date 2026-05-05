@@ -1,4 +1,4 @@
-import { COMPANY_LOGOS } from "../constants";
+import { COMPANY_LOGOS } from "../Constants";
 import { motion } from "motion/react";
 
 const Companies = () => {

@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { useScroll, useTransform, motion } from "motion/react";
-import { TESTIMONIALS } from "../constants";
+import { TESTIMONIALS } from "../Constants";
 import rock from "../assets/round-rock.jpg";
 
 export const Testimonial = () => {

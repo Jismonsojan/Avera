@@ -1,4 +1,4 @@
-import { LINKS } from "../constants";
+import { LINKS } from "../Constants";
 import FooterLogo from "../assets/footer-man.png";
 
 export const Footer = () => {

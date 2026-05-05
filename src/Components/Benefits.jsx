@@ -1,4 +1,4 @@
-import { BENEFITS_CONTENT } from "../constants";
+import { BENEFITS_CONTENT } from "../Constants";
 import { motion } from "motion/react";
 
 export const Benefits = () => {

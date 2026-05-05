@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { HERO_CONTENT } from "../constants";
+import { HERO_CONTENT } from "../Constants";
 
 export const Hero = () => {
   return (

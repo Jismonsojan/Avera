@@ -1,4 +1,4 @@
-import { SPECS } from "../constants";
+import { SPECS } from "../Constants";
 import { motion } from "motion/react";
 
 export const Specs = () => {
